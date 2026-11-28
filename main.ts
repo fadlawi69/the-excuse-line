@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Error report: task failed successfully. Root cause: me. Patch notes: also me. I have already forgiven myself on your behalf.";
+  "Incident report: bounty lost. Cause of loss: me. Contributing factor: also me. I accept full responsibility — and have pre-forgiven myself in the same form.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
